@@ -1,0 +1,47 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "tp": 4,
+  "context_tokens": 16634,
+  "burst_size": 8,
+  "decode_tokens": 256,
+  "theta_ms": {
+    "2": 8.458,
+    "4": 10.5933,
+    "8": 14.8051
+  },
+  "summary": {
+    "unlimited": {
+      "k": 8,
+      "mean_e2e_s": 3.8833,
+      "mean_delta_pct": 0.0,
+      "throughput_req_s": 2.0558,
+      "tput_delta_pct": 0.0
+    },
+    "limit_k4": {
+      "k": 4,
+      "mean_e2e_s": 4.175,
+      "mean_delta_pct": 7.51,
+      "throughput_req_s": 1.4356,
+      "tput_delta_pct": -30.17,
+      "proposition1": {
+        "theta_ratio": 1.3976,
+        "threshold": 1.5,
+        "pred_delta_pct": 7.33,
+        "pred_tput_pct": -30.12
+      }
+    },
+    "limit_k2": {
+      "k": 2,
+      "mean_e2e_s": 5.5555,
+      "mean_delta_pct": 43.06,
+      "throughput_req_s": 0.8992,
+      "tput_delta_pct": -56.26,
+      "proposition1": {
+        "theta_ratio": 1.7504,
+        "threshold": 2.5,
+        "pred_delta_pct": 42.82,
+        "pred_tput_pct": -56.24
+      }
+    }
+  }
+}

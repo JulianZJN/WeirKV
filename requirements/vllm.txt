@@ -1,0 +1,5 @@
+# vLLM continuous-batching evaluation environment (matches paper evaluation on TP=2 / TP=4)
+-r base.txt
+vllm==0.26.0
+transformers>=4.50.0
+pyarrow>=14.0

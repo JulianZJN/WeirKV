@@ -1,0 +1,4 @@
+# CPU-only dependencies: offline rule CLI, unit tests, and full paper figure reproduction
+numpy>=1.24
+matplotlib>=3.8
+pytest>=8.0

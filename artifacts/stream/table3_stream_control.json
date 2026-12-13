@@ -1,0 +1,134 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "context_tokens": 16634,
+  "retained_ratio": 0.75,
+  "hardware": "2x RTX 4090 / 4090D (24 GB)",
+  "designs": [
+    {
+      "design": "lock_first",
+      "copy_permits_m": "unlimited",
+      "concurrency_limit_k": "unlimited",
+      "target_mean_s": 39.06,
+      "all_request_mean_s": 38.1,
+      "throughput_req_s": 0.1713,
+      "peak_copy_gib_per_gpu": 0.86,
+      "max_concurrent_copy_buffers": 1,
+      "target_by_offset_s": {
+        "0s": 46.644,
+        "5s": 41.853,
+        "20s": 28.697
+      },
+      "corunning_latency": {},
+      "delta_all_vs_no_limit_pct": -0.26,
+      "delta_target_vs_no_limit_pct": -10.37
+    },
+    {
+      "design": "copy_first",
+      "copy_permits_m": "unlimited",
+      "concurrency_limit_k": "unlimited",
+      "target_mean_s": 40.62,
+      "all_request_mean_s": 38.0,
+      "throughput_req_s": 0.1778,
+      "peak_copy_gib_per_gpu": 6.85,
+      "max_concurrent_copy_buffers": 8,
+      "target_by_offset_s": {
+        "0s": 27.753,
+        "5s": 53.987,
+        "20s": 40.117
+      },
+      "corunning_latency": {},
+      "delta_all_vs_no_limit_pct": -0.52,
+      "delta_target_vs_no_limit_pct": -6.79
+    },
+    {
+      "design": "no_lock",
+      "copy_permits_m": "unlimited",
+      "concurrency_limit_k": "unlimited",
+      "target_mean_s": 44.86,
+      "all_request_mean_s": 38.1,
+      "throughput_req_s": 0.1781,
+      "peak_copy_gib_per_gpu": 6.0,
+      "max_concurrent_copy_buffers": 7,
+      "target_by_offset_s": {
+        "0s": 45.294,
+        "5s": 45.535,
+        "20s": 43.739
+      },
+      "corunning_latency": {},
+      "delta_all_vs_no_limit_pct": -0.26,
+      "delta_target_vs_no_limit_pct": 2.94
+    },
+    {
+      "design": "no_limit",
+      "copy_permits_m": "2",
+      "concurrency_limit_k": "unlimited",
+      "target_mean_s": 43.58,
+      "all_request_mean_s": 38.2,
+      "throughput_req_s": 0.1852,
+      "peak_copy_gib_per_gpu": 1.71,
+      "max_concurrent_copy_buffers": 2,
+      "target_by_offset_s": {
+        "0s": 43.11,
+        "5s": 44.761,
+        "20s": 42.866
+      },
+      "corunning_latency": {},
+      "delta_all_vs_no_limit_pct": 0.0,
+      "delta_target_vs_no_limit_pct": 0.0
+    },
+    {
+      "design": "weirkv_k3",
+      "copy_permits_m": "2",
+      "concurrency_limit_k": "3",
+      "target_mean_s": 29.24,
+      "all_request_mean_s": 30.7,
+      "throughput_req_s": 0.2093,
+      "peak_copy_gib_per_gpu": 1.71,
+      "max_concurrent_copy_buffers": 2,
+      "target_by_offset_s": {
+        "0s": 32.784,
+        "5s": 28.047,
+        "20s": 26.884
+      },
+      "corunning_latency": {},
+      "delta_all_vs_no_limit_pct": -19.63,
+      "delta_target_vs_no_limit_pct": -32.91
+    },
+    {
+      "design": "limit_k4",
+      "copy_permits_m": "2",
+      "concurrency_limit_k": "4",
+      "target_mean_s": 34.68,
+      "all_request_mean_s": 32.6,
+      "throughput_req_s": 0.2021,
+      "peak_copy_gib_per_gpu": 1.71,
+      "max_concurrent_copy_buffers": 2,
+      "target_by_offset_s": {
+        "0s": 29.86,
+        "5s": 37.559,
+        "20s": 36.626
+      },
+      "corunning_latency": {},
+      "delta_all_vs_no_limit_pct": -14.66,
+      "delta_target_vs_no_limit_pct": -20.42
+    },
+    {
+      "design": "limit_k2",
+      "copy_permits_m": "2",
+      "concurrency_limit_k": "2",
+      "target_mean_s": 32.34,
+      "all_request_mean_s": 35.1,
+      "throughput_req_s": 0.1766,
+      "peak_copy_gib_per_gpu": 1.71,
+      "max_concurrent_copy_buffers": 2,
+      "target_by_offset_s": {
+        "0s": 32.09,
+        "5s": 30.051,
+        "20s": 34.883
+      },
+      "corunning_latency": {},
+      "delta_all_vs_no_limit_pct": -8.12,
+      "delta_target_vs_no_limit_pct": -25.79
+    }
+  ]
+}

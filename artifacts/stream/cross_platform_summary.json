@@ -1,0 +1,60 @@
+{
+  "platforms": [
+    {
+      "platform": "2x RTX 4090 (Qwen3-8B, b=8)",
+      "mix": "mixed",
+      "lock_first_s": 4.195,
+      "lock_first_ci95": [
+        3.076,
+        5.325
+      ],
+      "copy_first_s": -25.824,
+      "copy_first_ci95": [
+        -26.655,
+        -24.981
+      ]
+    },
+    {
+      "platform": "2x H800 (Qwen3-8B, b=8)",
+      "mix": "mixed",
+      "lock_first_s": 2.462,
+      "lock_first_ci95": [
+        1.001,
+        3.947
+      ],
+      "copy_first_s": -7.979,
+      "copy_first_ci95": [
+        -9.151,
+        -6.799
+      ]
+    },
+    {
+      "platform": "2x H800 (Qwen3-8B, b=8)",
+      "mix": "all_check_triggered",
+      "lock_first_s": -9.809,
+      "lock_first_ci95": [
+        -10.841,
+        -8.782
+      ],
+      "copy_first_s": -10.021,
+      "copy_first_ci95": [
+        -11.109,
+        -8.957
+      ]
+    },
+    {
+      "platform": "2x A100 40GB (Qwen2.5-14B, b=4)",
+      "mix": "mixed",
+      "lock_first_s": 40.962,
+      "lock_first_ci95": [
+        34.304,
+        47.303
+      ],
+      "copy_first_s": 4.09,
+      "copy_first_ci95": [
+        -2.473,
+        9.863
+      ]
+    }
+  ]
+}

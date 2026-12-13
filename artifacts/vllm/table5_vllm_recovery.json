@@ -1,0 +1,226 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "tp": 2,
+  "workloads": [
+    {
+      "workload": "Stateful 16.6K (B=8)",
+      "designs": [
+        {
+          "design": "no_recovery",
+          "target_mean_s": 4.831,
+          "all_mean_s": 5.51,
+          "copy_mib_per_gpu": 0,
+          "delta_vs_full_prefix_pct": -3.02,
+          "delta_vs_no_recovery_pct": 0.0,
+          "target_itl_p99_ms": 22.8,
+          "target_by_offset_s": {
+            "0.0s": 5.693,
+            "1.5s": 4.906,
+            "3.5s": 3.893
+          }
+        },
+        {
+          "design": "full_prefix_copy",
+          "target_mean_s": 4.938,
+          "all_mean_s": 5.681,
+          "copy_mib_per_gpu": 2339,
+          "delta_vs_full_prefix_pct": 0.0,
+          "delta_vs_no_recovery_pct": 3.12,
+          "target_itl_p99_ms": 32.0,
+          "target_by_offset_s": {
+            "0.0s": 5.785,
+            "1.5s": 5.029,
+            "3.5s": 4.0
+          }
+        },
+        {
+          "design": "weirkv",
+          "target_mean_s": 4.884,
+          "all_mean_s": 5.599,
+          "copy_mib_per_gpu": 702,
+          "delta_vs_full_prefix_pct": -1.46,
+          "delta_vs_no_recovery_pct": 1.61,
+          "target_itl_p99_ms": 24.27,
+          "target_by_offset_s": {
+            "0.0s": 5.734,
+            "1.5s": 4.981,
+            "3.5s": 3.938
+          }
+        },
+        {
+          "design": "full_prefix_limit_k4",
+          "target_mean_s": 5.402,
+          "all_mean_s": 6.136,
+          "copy_mib_per_gpu": 2339,
+          "delta_vs_full_prefix_pct": 7.99,
+          "delta_vs_no_recovery_pct": 11.36,
+          "target_itl_p99_ms": 17.96,
+          "target_by_offset_s": {
+            "0.0s": 4.264,
+            "1.5s": 6.967,
+            "3.5s": 4.974
+          }
+        },
+        {
+          "design": "full_prefix_limit_k2",
+          "target_mean_s": 9.731,
+          "all_mean_s": 8.36,
+          "copy_mib_per_gpu": 2339,
+          "delta_vs_full_prefix_pct": 47.15,
+          "delta_vs_no_recovery_pct": 51.73,
+          "target_itl_p99_ms": 13.55,
+          "target_by_offset_s": {
+            "0.0s": 6.879,
+            "1.5s": 12.155,
+            "3.5s": 10.159
+          }
+        }
+      ],
+      "recompute_itl": {
+        "bystander_itl_p99_ms": 337.04,
+        "bystander_itl_max_ms": 365.43
+      }
+    },
+    {
+      "workload": "Stateful 32.8K (B=4)",
+      "designs": [
+        {
+          "design": "no_recovery",
+          "target_mean_s": 4.78,
+          "all_mean_s": 5.251,
+          "copy_mib_per_gpu": 0,
+          "delta_vs_full_prefix_pct": -3.64,
+          "delta_vs_no_recovery_pct": 0.0,
+          "target_itl_p99_ms": 22.28,
+          "target_by_offset_s": {
+            "0.0s": 5.526,
+            "1.5s": 4.84,
+            "3.5s": 3.975
+          }
+        },
+        {
+          "design": "full_prefix_copy",
+          "target_mean_s": 4.891,
+          "all_mean_s": 5.45,
+          "copy_mib_per_gpu": 2304,
+          "delta_vs_full_prefix_pct": 0.0,
+          "delta_vs_no_recovery_pct": 3.77,
+          "target_itl_p99_ms": 26.76,
+          "target_by_offset_s": {
+            "0.0s": 5.573,
+            "1.5s": 5.013,
+            "3.5s": 4.087
+          }
+        },
+        {
+          "design": "weirkv",
+          "target_mean_s": 4.831,
+          "all_mean_s": 5.348,
+          "copy_mib_per_gpu": 691,
+          "delta_vs_full_prefix_pct": -1.86,
+          "delta_vs_no_recovery_pct": 1.84,
+          "target_itl_p99_ms": 22.93,
+          "target_by_offset_s": {
+            "0.0s": 5.554,
+            "1.5s": 4.898,
+            "3.5s": 4.041
+          }
+        },
+        {
+          "design": "full_prefix_limit_k2",
+          "target_mean_s": 5.302,
+          "all_mean_s": 5.841,
+          "copy_mib_per_gpu": 2304,
+          "delta_vs_full_prefix_pct": 7.18,
+          "delta_vs_no_recovery_pct": 11.22,
+          "target_itl_p99_ms": 17.91,
+          "target_by_offset_s": {
+            "0.0s": 4.207,
+            "1.5s": 6.85,
+            "3.5s": 4.85
+          }
+        }
+      ],
+      "recompute_itl": {
+        "bystander_itl_p99_ms": 427.19,
+        "bystander_itl_max_ms": 567.9
+      }
+    },
+    {
+      "workload": "OpenHands (B=8)",
+      "designs": [
+        {
+          "design": "no_recovery",
+          "target_mean_s": 1.022,
+          "all_mean_s": 1.762,
+          "copy_mib_per_gpu": 0,
+          "delta_vs_full_prefix_pct": -8.3,
+          "delta_vs_no_recovery_pct": 0.0,
+          "target_itl_p99_ms": null,
+          "target_by_offset_s": {
+            "0.0s": 1.361,
+            "1.5s": 0.889,
+            "3.5s": 0.816
+          }
+        },
+        {
+          "design": "full_prefix_copy",
+          "target_mean_s": 1.037,
+          "all_mean_s": 1.922,
+          "copy_mib_per_gpu": 1950,
+          "delta_vs_full_prefix_pct": 0.0,
+          "delta_vs_no_recovery_pct": 9.06,
+          "target_itl_p99_ms": null,
+          "target_by_offset_s": {
+            "0.0s": 1.375,
+            "1.5s": 0.917,
+            "3.5s": 0.821
+          }
+        },
+        {
+          "design": "weirkv",
+          "target_mean_s": 1.025,
+          "all_mean_s": 1.828,
+          "copy_mib_per_gpu": 585,
+          "delta_vs_full_prefix_pct": -4.87,
+          "delta_vs_no_recovery_pct": 3.74,
+          "target_itl_p99_ms": null,
+          "target_by_offset_s": {
+            "0.0s": 1.35,
+            "1.5s": 0.906,
+            "3.5s": 0.821
+          }
+        },
+        {
+          "design": "full_prefix_limit_k4",
+          "target_mean_s": 1.063,
+          "all_mean_s": 2.132,
+          "copy_mib_per_gpu": 1950,
+          "delta_vs_full_prefix_pct": 10.92,
+          "delta_vs_no_recovery_pct": 20.97,
+          "target_itl_p99_ms": null,
+          "target_by_offset_s": {
+            "0.0s": 1.07,
+            "1.5s": 1.299,
+            "3.5s": 0.818
+          }
+        },
+        {
+          "design": "full_prefix_limit_k2",
+          "target_mean_s": 2.821,
+          "all_mean_s": 3.288,
+          "copy_mib_per_gpu": 1950,
+          "delta_vs_full_prefix_pct": 71.1,
+          "delta_vs_no_recovery_pct": 86.6,
+          "target_itl_p99_ms": null,
+          "target_by_offset_s": {
+            "0.0s": 2.396,
+            "1.5s": 3.97,
+            "3.5s": 2.098
+          }
+        }
+      ],
+      "recompute_itl": null
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "context_tokens": 16634,
+  "turns_per_session": 4,
+  "sessions_per_block": 16,
+  "slo_s": 120.0,
+  "summary": [
+    {
+      "load": "Low (24.7s)",
+      "inter_arrival_s": 24.7,
+      "design": "weirkv_k3",
+      "session_slots": 3,
+      "n_blocks": 6,
+      "mean_response_s": 40.21,
+      "response_se_s": 3.9,
+      "goodput_per_s": 0.1436,
+      "goodput_se_per_s": 0.0033,
+      "peak_gib_per_gpu": 11.68
+    },
+    {
+      "load": "Low (24.7s)",
+      "inter_arrival_s": 24.7,
+      "design": "copy_first_4",
+      "session_slots": 4,
+      "n_blocks": 6,
+      "mean_response_s": 45.05,
+      "response_se_s": 2.87,
+      "goodput_per_s": 0.1425,
+      "goodput_se_per_s": 0.0031,
+      "peak_gib_per_gpu": 12.36
+    },
+    {
+      "load": "High (12.4s)",
+      "inter_arrival_s": 12.4,
+      "design": "weirkv_k3",
+      "session_slots": 3,
+      "n_blocks": 6,
+      "mean_response_s": 114.88,
+      "response_se_s": 5.67,
+      "goodput_per_s": 0.085,
+      "goodput_se_per_s": 0.0078,
+      "peak_gib_per_gpu": 11.35
+    },
+    {
+      "load": "High (12.4s)",
+      "inter_arrival_s": 12.4,
+      "design": "copy_first_4",
+      "session_slots": 4,
+      "n_blocks": 6,
+      "mean_response_s": 126.04,
+      "response_se_s": 7.77,
+      "goodput_per_s": 0.0744,
+      "goodput_se_per_s": 0.0081,
+      "peak_gib_per_gpu": 12.33
+    },
+    {
+      "load": "High (12.4s)",
+      "inter_arrival_s": 12.4,
+      "design": "no_lock_8",
+      "session_slots": 8,
+      "n_blocks": 6,
+      "mean_response_s": 134.45,
+      "response_se_s": 6.24,
+      "goodput_per_s": 0.0695,
+      "goodput_se_per_s": 0.0049,
+      "peak_gib_per_gpu": 16.54
+    }
+  ],
+  "response_components": [
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "lock_first",
+      "component": "slot_wait_s",
+      "seconds": 0.3509
+    },
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "lock_first",
+      "component": "archive_s",
+      "seconds": 9.3244
+    },
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "lock_first",
+      "component": "earlier_turns_s",
+      "seconds": 18.2893
+    },
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "lock_first",
+      "component": "own_call_s",
+      "seconds": 12.8752
+    },
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "copy_first",
+      "component": "slot_wait_s",
+      "seconds": 0.2714
+    },
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "copy_first",
+      "component": "archive_s",
+      "seconds": 9.4831
+    },
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "copy_first",
+      "component": "earlier_turns_s",
+      "seconds": 19.3226
+    },
+    {
+      "stream": "mixed",
+      "load": "low",
+      "design": "copy_first",
+      "component": "own_call_s",
+      "seconds": 13.278
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "lock_first",
+      "component": "slot_wait_s",
+      "seconds": 55.5252
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "lock_first",
+      "component": "archive_s",
+      "seconds": 11.0716
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "lock_first",
+      "component": "earlier_turns_s",
+      "seconds": 28.6498
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "lock_first",
+      "component": "own_call_s",
+      "seconds": 18.8708
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "copy_first",
+      "component": "slot_wait_s",
+      "seconds": 56.1177
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "copy_first",
+      "component": "archive_s",
+      "seconds": 11.1751
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "copy_first",
+      "component": "earlier_turns_s",
+      "seconds": 28.4863
+    },
+    {
+      "stream": "mixed",
+      "load": "high",
+      "design": "copy_first",
+      "component": "own_call_s",
+      "seconds": 18.7044
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "lock_first",
+      "component": "slot_wait_s",
+      "seconds": 46.3676
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "lock_first",
+      "component": "archive_s",
+      "seconds": 15.0019
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "lock_first",
+      "component": "earlier_turns_s",
+      "seconds": 26.4735
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "lock_first",
+      "component": "own_call_s",
+      "seconds": 17.0125
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "copy_first",
+      "component": "slot_wait_s",
+      "seconds": 45.8282
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "copy_first",
+      "component": "archive_s",
+      "seconds": 14.8741
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "copy_first",
+      "component": "earlier_turns_s",
+      "seconds": 26.3893
+    },
+    {
+      "stream": "check_triggered_only",
+      "load": "high",
+      "design": "copy_first",
+      "component": "own_call_s",
+      "seconds": 16.9375
+    }
+  ]
+}

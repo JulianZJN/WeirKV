@@ -1,0 +1,4 @@
+k,predicted_throughput_delta_pct,measured_throughput_delta_pct,ci95_low_pct,ci95_high_pct
+2,-4.2217,-4.6193,-7.4651,-2.3015
+3,11.1169,13.0263,9.6794,15.6734
+4,9.9339,9.1212,6.0791,11.7243

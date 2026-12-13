@@ -1,0 +1,7 @@
+arrival_offset_s,design,lock_wait_s,decode_s,mean_corunning
+0,lock_first,3.03143,30.7366,6.98
+0,copy_first,1e-05,15.139,2.9692
+5,lock_first,0.00985,28.5337,6.9776
+5,copy_first,9.4606,31.0574,6.947
+20,lock_first,1e-05,15.937,5.3
+20,copy_first,1e-05,26.4573,6.6378

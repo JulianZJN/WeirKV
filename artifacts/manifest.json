@@ -1,0 +1,92 @@
+{
+  "description": "Curated summary artifacts for reproducing WeirKV paper figures and tables on CPU.",
+  "total_files": 17,
+  "total_bytes": 33397,
+  "files": [
+    {
+      "path": "service/service_six_blocks.json",
+      "bytes": 5414,
+      "sha256": "26962b8c8daa1d66cec3ea100647ad8bca3b28ece7f8dc2959de1361ed632301"
+    },
+    {
+      "path": "stream/arrival_entry_decode.csv",
+      "bytes": 270,
+      "sha256": "f53aeac57dfda172895d6511fd4340280df6ce88ff0ec5c6ee304ddf9f6e5221"
+    },
+    {
+      "path": "stream/arrival_phase_effect.csv",
+      "bytes": 206,
+      "sha256": "563e4c35b17218845250b03aa42947e826af615edfe1d2962bf0149b202eb468"
+    },
+    {
+      "path": "stream/continuous_reconstruction.csv",
+      "bytes": 7614,
+      "sha256": "a766a2b33213ba255de6b9c3b2517ee77fd750e6a9dc8e86bd504c1a289bf0d8"
+    },
+    {
+      "path": "stream/cross_concurrency_sweep.csv",
+      "bytes": 656,
+      "sha256": "eea78eb0b17a128538ccb63ebddf5fe62cd2f326e6bf73ee5528c0d3021be41f"
+    },
+    {
+      "path": "stream/cross_platform_summary.json",
+      "bytes": 1139,
+      "sha256": "33c95706bfab9cd57ae11b4ed0c80b5a9a91b222569cabffbc657fd621258153"
+    },
+    {
+      "path": "stream/motivation_target_split.csv",
+      "bytes": 1987,
+      "sha256": "ffa40a728bd3a2856d220e54082373d8c748297a10d2598312a17e128f725926"
+    },
+    {
+      "path": "stream/table3_stream_control.json",
+      "bytes": 3712,
+      "sha256": "8be1b6f4e993ddd6c3bbe078fa1e28727ebe928b3960300366bfbf8386fdc900"
+    },
+    {
+      "path": "stream/theta_stream.csv",
+      "bytes": 264,
+      "sha256": "3a2c297016b28d311148f29f4f1d6461e0fa7d6b212525aebb4722c9a90a8bb6"
+    },
+    {
+      "path": "stream/throughput_pred_vs_meas.csv",
+      "bytes": 192,
+      "sha256": "82f19bb7e8eca0c4719d6044c52cc834a9598179e9c21beafd397bcd02f18ea3"
+    },
+    {
+      "path": "vllm/table5_vllm_recovery.json",
+      "bytes": 6302,
+      "sha256": "6927292b8cbdbe0d3d4ebbf9f8be48d93780a99087e13aa19ae5cf410664ae9f"
+    },
+    {
+      "path": "vllm/vllm_prop1_qwen3_4b_tp2_16k_b8.json",
+      "bytes": 994,
+      "sha256": "35c3619bd6d7df903867ccfeba06eeee8f187f558fa782564d1973a33c731eea"
+    },
+    {
+      "path": "vllm/vllm_prop1_qwen3_4b_tp2_24k_b8.json",
+      "bytes": 995,
+      "sha256": "ff9386903d71e491afedb484015ee4c50560a870e57224791922677e792426a3"
+    },
+    {
+      "path": "vllm/vllm_prop1_qwen3_8b_tp2_16k_b8.json",
+      "bytes": 997,
+      "sha256": "1968db8c005cebf91201e4c29dfbc2de9dc05dc1ab6dd671a7048090d996eaf2"
+    },
+    {
+      "path": "vllm/vllm_prop1_qwen3_8b_tp2_32k_b4.json",
+      "bytes": 661,
+      "sha256": "394f7d34bf66175d7d2ef47cce555a5f8f96b123b119b685d816ae450156ddd1"
+    },
+    {
+      "path": "vllm/vllm_prop1_qwen3_8b_tp4_16k_b8.json",
+      "bytes": 995,
+      "sha256": "4276108bba1bf85ef3a7d327f6d4163ab4f8c6eeffd53859c930e2753ea2f7c0"
+    },
+    {
+      "path": "vllm/vllm_prop1_qwen3_8b_tp4_38k_b8.json",
+      "bytes": 999,
+      "sha256": "6fb4b7cb90282083fe4e7cd90300ff32f3baf4c114da20d2ceb6693f9678e66d"
+    }
+  ]
+}
